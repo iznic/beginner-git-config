@@ -1,0 +1,14 @@
+# Installer settings for the shared Git profile.
+source = ".gitconfig"
+target = ".gitconfig"
+backup_suffix = ".backup"
+mode = "symlink"
+
+[aliases]
+status = "st"
+branch = "br"
+checkout = "co"
+
+[checks]
+require_git = true
+warn_on_existing = true
