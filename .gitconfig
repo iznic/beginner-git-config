@@ -1,0 +1,43 @@
+# Shared beginner Git configuration.
+# Set user.name and user.email yourself after installing.
+[init]
+    defaultBranch = main
+[pull]
+    rebase = true
+    ff = only
+[fetch]
+    prune = true
+    pruneTags = true
+[color]
+    ui = auto
+[color "branch"]
+    current = yellow reverse
+    local = yellow
+    remote = green
+[color "status"]
+    added = green
+    changed = yellow
+    untracked = red
+[core]
+    editor = nano
+    autocrlf = input
+    pager = less -FRX
+[rebase]
+    autosquash = true
+    autostash = true
+[merge]
+    conflictstyle = diff3
+[push]
+    default = simple
+    autoSetupRemote = true
+[alias]
+    st = status --short --branch
+    br = branch --sort=-committerdate
+    co = checkout
+    sw = switch
+    lg = log --oneline --graph --decorate --max-count=20
+    last = log -1 --stat
+[diff]
+    colorMoved = default
+[help]
+    autocorrect = 1
