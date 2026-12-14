@@ -18,6 +18,9 @@ cd beginner-git-config
 ```
 The installer reads `config/git.toml`, copies `.gitconfig` into place, and stores any previous file with the configured backup suffix.
 
+## First commit
+Run `git config --global user.name` and `git config --global user.email` once before committing. The shared file intentionally leaves identity fields empty.
+
 ## Edge cases
 - Existing `.gitconfig` files are never overwritten silently.
 - `--dry-run` prints the target path without touching the home directory.
